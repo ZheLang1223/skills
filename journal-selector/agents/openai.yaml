@@ -1,0 +1,4 @@
+interface:
+  display_name: "智能选刊与投稿决策"
+  short_description: "从稿件、研究计划或 Zotero 文献发现期刊，比较投稿策略与实验差距"
+  default_prompt: "请用 $journal-selector 根据我的研究内容推荐期刊并解释选刊依据。"

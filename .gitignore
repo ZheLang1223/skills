@@ -1,0 +1,23 @@
+# Local-only skills (not open-sourced)
+reading-wiki/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & local configs
+.env
+.env.*
+*.local.*
+local/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

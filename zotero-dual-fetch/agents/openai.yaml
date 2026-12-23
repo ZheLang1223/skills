@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文获取与 Zotero 导入"
+  short_description: "优先通过 API 获取论文，失败后用内置浏览器获取并导入 Zotero"
+  default_prompt: "用 $zotero-dual-fetch 获取这篇论文的 PDF 并导入 Zotero。"

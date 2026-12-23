@@ -1,0 +1,5 @@
+timeout: 12
+max_mb: 60
+workers: 4
+max_candidates: 8
+cache_hours: 24

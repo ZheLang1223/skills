@@ -1,0 +1,36 @@
+{
+  "kind": "assessment",
+  "study": "AI-SEE",
+  "revision": "v1",
+  "journal_id": "ieee-sensors-journal-1530-437X",
+  "title": "稿件与目标刊适配分析",
+  "sections": {
+    "结论与条件": [
+      {
+        "type": "判断",
+        "text": "替换为实际判断",
+        "refs": [
+          "s1"
+        ]
+      }
+    ],
+    "反例和关键缺口": [
+      {
+        "type": "待核验",
+        "text": "列出当前证据不能回答的问题"
+      }
+    ],
+    "补强顺序": [
+      {
+        "type": "建议",
+        "text": "按实际证据提出建议"
+      }
+    ]
+  },
+  "sources": {
+    "s1": {
+      "location": "替换为已读来源及定位",
+      "checked": "YYYY-MM-DD"
+    }
+  }
+}
